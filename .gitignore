@@ -1,0 +1,17 @@
+node_modules/
+kidneydisorder/node_modules/
+.env
+.env.*
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+ml_api/__pycache__/
+logs/
+dist/
+build/
